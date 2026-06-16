@@ -1,3 +1,4 @@
+![demo](demo.png)
 # AI Tool-Calling Agent
 
 A command-line AI assistant in Python that uses a large language model
